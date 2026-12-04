@@ -245,17 +245,20 @@ Building a structured full-stack application with modern frontend and backend te
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sivasankar099&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&cache_seconds=86400" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sivasankar099&layout=compact&theme=transparent&hide_border=true&cache_seconds=86400" height="180"/>
-   <img src="https://streak-stats.demolab.com/?user=sivasankar099&theme=transparent&hide_border=true&cache_seconds=86400" height="180"/>
+  <img src="https://raw.githubusercontent.com/sivasankar099/sivasankar099/main/profile-summary-card-output/github_dark/3-stats.svg" height="180"/>
+  <img src="https://raw.githubusercontent.com/sivasankar099/sivasankar099/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" height="180"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=sivasankar099&theme=transparent&hide_border=true&cache_seconds=86400" height="180"/>
 </p>
 
 ---
 
-## 📈 Contribution Activity
+## 📈 Productive Time
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sivasankar099&theme=github-compact&hide_border=true&area=true" width="95%"/>
+  <img src="https://raw.githubusercontent.com/sivasankar099/sivasankar099/main/profile-summary-card-output/github_dark/4-productive-time.svg" width="60%"/>
 </p>
 
 ---
